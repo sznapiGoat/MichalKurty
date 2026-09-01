@@ -53,6 +53,15 @@ export default function RootLayout({
       lang="cs"
       className={`${display.variable} ${body.variable} ${mono.variable}`}
     >
+      <head>
+        {/* Set before first paint so scroll reveals never hide content from
+            visitors whose scripts fail to load. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js')",
+          }}
+        />
+      </head>
       <body className="flex min-h-screen flex-col bg-mist font-sans antialiased">
         <a
           href="#obsah"

@@ -5,6 +5,8 @@ export type Service = {
   nav: string;
   /** Short label used on the homepage grid. */
   card: string;
+  /** Card copy on the homepage. Deliberately shorter than the page lede. */
+  cardText: string;
   h1: string;
   title: string;
   description: string;
@@ -24,6 +26,8 @@ export const services: Service[] = [
     slug: "vodoinstalace",
     nav: "Vodoinstalace",
     card: "Voda",
+    cardText:
+      "Nové rozvody vody i opravy toho, co už dosloužilo. Od výměny baterie po kompletní rozvod v novostavbě.",
     h1: "Vodoinstalace Znojmo",
     title: "Vodoinstalace Znojmo | Michal Kurty",
     description:
@@ -72,6 +76,8 @@ export const services: Service[] = [
     slug: "topeni-a-kotle",
     nav: "Topení a kotle",
     card: "Teplo",
+    cardText:
+      "Montáž, opravy a údržba topných systémů a kotlů. Plynové i na tuhá paliva, prohlídka před sezonou i výjezd v lednu.",
     h1: "Topení a servis kotlů Znojmo",
     title: "Servis kotlů a topení Znojmo | Michal Kurty",
     description:
@@ -121,6 +127,8 @@ export const services: Service[] = [
     slug: "tepelna-cerpadla",
     nav: "Tepelná čerpadla",
     card: "Čerpadla",
+    cardText:
+      "Pravidelná údržba a kontrola výkonu po instalaci. Většina čerpadel ve Znojmě servis nikdy neviděla.",
     h1: "Servis tepelných čerpadel Znojmo",
     title: "Servis tepelných čerpadel Znojmo | Michal Kurty",
     description:

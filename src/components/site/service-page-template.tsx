@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { Check } from "lucide-react";
 import type { Service } from "@/content/services";
+import { faqByService } from "@/content/faq";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo";
 import { CTASection } from "./cta-section";
+import { Faq, faqJsonLd } from "./faq";
 import { JsonLd } from "./jsonld";
 import { PageHeader } from "./page-header";
 import { Reveal } from "./reveal";
@@ -20,6 +22,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
     { name: "Úvod", path: "/" },
     { name: service.nav, path: `/${service.slug}` },
   ];
+  const faq = faqByService[service.slug] ?? [];
 
   return (
     <>
@@ -31,6 +34,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
             path: `/${service.slug}`,
           }),
           breadcrumbJsonLd(crumbs),
+          ...(faq.length ? [faqJsonLd(faq)] : []),
         ]}
       />
 
@@ -111,7 +115,13 @@ export function ServicePageTemplate({ service }: { service: Service }) {
         </div>
       </Section>
 
-      <Section tone="paper" className="py-14 lg:py-16">
+      {faq.length > 0 && (
+        <Section tone="paper">
+          <Faq items={faq} />
+        </Section>
+      )}
+
+      <Section tone="light" className="py-14 lg:py-16">
         <ul className="grid gap-px overflow-hidden border border-ink/10 bg-ink/10 sm:grid-cols-3">
           {crossLinks.map((link) => (
             <li key={link.href}>

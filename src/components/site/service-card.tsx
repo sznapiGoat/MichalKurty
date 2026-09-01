@@ -30,7 +30,7 @@ export function ServiceCard({ service }: { service: Service }) {
       <h3 className="mt-7 font-display text-2xl font-bold tracking-tight">
         {service.nav}
       </h3>
-      <p className="mt-3 text-[15px] leading-relaxed text-ink/70">{service.lede}</p>
+      <p className="mt-3 text-[15px] leading-relaxed text-ink/70">{service.cardText}</p>
 
       <ul className="mt-6 space-y-2 border-t border-ink/10 pt-5 text-[14px] text-ink/60">
         {service.scope.slice(0, 3).map((item) => (
@@ -41,7 +41,7 @@ export function ServiceCard({ service }: { service: Service }) {
         ))}
       </ul>
 
-      <span className="mt-7 inline-flex items-center gap-2 font-mono text-[12px] uppercase tracking-[0.14em] text-copper-deep">
+      <span className="mt-auto inline-flex items-center gap-2 pt-7 font-mono text-[12px] uppercase tracking-[0.14em] text-copper-deep">
         Detail služby
         <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden />
       </span>

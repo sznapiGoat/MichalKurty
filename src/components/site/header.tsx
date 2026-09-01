@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
 import { nav, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
+import { LogoMark } from "./logo";
 import { WhatsAppIcon } from "./whatsapp-icon";
 
 export function Header() {
@@ -26,17 +27,12 @@ export function Header() {
       <header className="sticky top-0 z-50 border-b border-white/10 bg-ink/95 supports-[backdrop-filter]:bg-ink/80 supports-[backdrop-filter]:backdrop-blur-md">
         <div className="container flex h-[72px] items-center justify-between gap-6">
           <Link href="/" className="group flex items-center gap-3" aria-label="Michal Kurty, úvodní strana">
-            <span
-              aria-hidden
-              className="flex size-9 items-center justify-center border border-copper/50 font-mono text-[13px] text-copper transition-colors group-hover:bg-copper group-hover:text-ink"
-            >
-              MK
-            </span>
+            <LogoMark className="size-9 shrink-0 text-copper transition-colors group-hover:text-copper-bright" />
             <span className="leading-none">
               <span className="block font-display text-[15px] font-bold tracking-tight text-white">
                 Michal Kurty
               </span>
-              <span className="mt-1 block font-mono text-[10px] uppercase tracking-[0.18em] text-mist-400">
+              <span className="mt-1 hidden font-mono text-[10px] uppercase tracking-[0.18em] text-mist-400 sm:block">
                 Voda / topení / kotle
               </span>
             </span>

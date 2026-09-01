@@ -43,7 +43,7 @@ export function PageHeader({
       <div className="container py-12 lg:py-16">
         <Breadcrumbs crumbs={crumbs} />
         <p className="spec-label mt-8 text-copper">{label}</p>
-        <h1 className="mt-4 max-w-3xl font-display text-[2.25rem] font-extrabold text-white display-tight sm:text-5xl lg:text-[3.5rem]">
+        <h1 className="mt-4 max-w-3xl break-words font-display text-[2rem] font-extrabold text-white display-tight sm:text-[2.9rem] md:text-5xl lg:text-[3.5rem]">
           {title}
         </h1>
         {lead && (

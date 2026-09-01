@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { nav, site, fullAddress } from "@/lib/site";
+import { LogoMark } from "./logo";
 import { WhatsAppIcon } from "./whatsapp-icon";
 
 export function Footer() {
@@ -8,6 +9,7 @@ export function Footer() {
     <footer className="border-t border-white/10 bg-ink text-mist">
       <div className="container grid gap-12 py-16 md:grid-cols-[1.2fr_1fr_1fr]">
         <div>
+          <LogoMark className="mb-5 size-11 text-copper" />
           <p className="font-display text-2xl font-bold tracking-tight text-white">
             Michal Kurty
           </p>
