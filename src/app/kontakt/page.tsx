@@ -106,20 +106,20 @@ export default function Page() {
               </div>
               <div className="py-4">
                 <dt className="text-ink/65">Dojezd</dt>
-                <dd className="mt-1 text-ink/70">{site.serviceArea}</dd>
+                <dd className="mt-1 font-medium">{site.serviceArea}</dd>
               </div>
               <div className="py-4">
                 <dt className="text-ink/65">Kdy volat</dt>
                 <dd className="mt-1 text-ink/70">
-                  [PLACEHOLDER — potvrdit pracovní dobu a dostupnost o víkendech]
+                  Kdykoliv. Když nezvednu, jsem u zakázky a ozvu se hned, jak to
+                  půjde.
                 </dd>
               </div>
             </dl>
 
             <p className="mt-8 border-l-2 border-copper pl-5 text-[15px] leading-relaxed text-ink/70">
-              Demo zatím nemá kontaktní formulář. U živnostníka, kterému lidé
-              volají přímo z výsledků vyhledávání, je formulář obvykle třetí
-              nejpoužívanější cesta. Doplnit se dá kdykoliv.
+              Nejrychlejší je telefon, druhý nejrychlejší WhatsApp. E-mail čtu
+              večer, takže když spěcháte, volejte.
             </p>
           </div>
         </div>

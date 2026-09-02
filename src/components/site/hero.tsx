@@ -8,7 +8,7 @@ export function Hero() {
   return (
     <section className="relative overflow-hidden bg-ink text-mist">
       <div className="container relative grid items-center gap-14 py-16 lg:grid-cols-[1.3fr_0.7fr] lg:gap-8 lg:py-24">
-        <div className="max-w-2xl">
+        <div className="min-w-0 max-w-2xl">
           <p className="spec-label text-copper">
             Znojmo · {fullAddress.split(",")[0]} · IČO {site.ico}
           </p>
@@ -44,7 +44,7 @@ export function Hero() {
           </div>
 
           <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.16em] text-mist-400">
-            Dojezd: {site.serviceArea}
+            Dojezd: {site.serviceArea}. {site.serviceAreaNote}
           </p>
 
           <Link

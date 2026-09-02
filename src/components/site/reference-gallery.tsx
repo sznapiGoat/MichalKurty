@@ -53,9 +53,9 @@ function PhotoSlot() {
         <line x1="100" y1="0" x2="0" y2="100" stroke="currentColor" strokeWidth="0.4" />
       </svg>
       <span className="relative bg-mist-200 px-3 text-center font-mono text-[10px] uppercase leading-relaxed tracking-[0.16em] text-ink/70">
-        [PLACEHOLDER
+        Foto
         <br />
-        foto z realizace]
+        doplníme
       </span>
     </div>
   );

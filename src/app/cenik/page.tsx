@@ -36,13 +36,12 @@ export default function Page() {
 
       <Section tone="paper">
         <div className="mb-12 max-w-3xl border-l-2 border-copper bg-mist p-5">
-          <span className="spec-label block text-copper-deep">
-            [PLACEHOLDER PRICING]
-          </span>
+          <span className="spec-label block text-copper-deep">Jak to funguje</span>
           <p className="mt-2 text-[15px] leading-relaxed text-ink/70">
-            Původní web žádné ceny neuvádí. Sazby v tabulce nejsou vymyšlené,
-            ale prázdné. Struktura je hotová, stačí doplnit čísla, jakmile je
-            klient potvrdí.
+            Pevný ceník nezveřejňuju, protože dvě stejně znějící zakázky se
+            rozsahem často liší a číslo z tabulky by vás jen zmátlo. Tady je
+            přehled toho, co se účtuje a na jakém základě. Konkrétní cenu vám
+            řeknu po telefonu, u větších prací po prohlídce, a předem.
           </p>
         </div>
 
@@ -62,12 +61,9 @@ export default function Page() {
               ukážu, co jsem nakoupil.
             </p>
             <p className="mt-3">
-              Cena za výjezd mimo Znojmo se řídí vzdáleností. Přesný dojezd je
-              potřeba potvrdit: {" "}
-              <span className="font-mono text-[13px] text-copper-deep">
-                [PLACEHOLDER — potvrdit s klientem přesný dojezd]
-              </span>
-              .
+              Cena za výjezd mimo Znojmo se řídí vzdáleností a řeknu vám ji
+              dopředu po telefonu. Nikdy se nestane, že byste se cenu dozvěděli
+              až z faktury.
             </p>
           </div>
 

@@ -1,9 +1,8 @@
-import { cn } from "@/lib/utils";
-
 export type PriceRow = {
   item: string;
+  /** How the work is charged, e.g. "za výjezd", "za běžný metr". */
   unit: string;
-  /** Undefined renders the placeholder marker instead of a made-up number. */
+  /** Fill in once the client confirms rates. Empty means no price column. */
   price?: string;
   note?: string;
 };
@@ -14,6 +13,9 @@ export type PriceGroup = {
 };
 
 export function PricingTable({ groups }: { groups: PriceGroup[] }) {
+  // The column only appears once there is at least one real number to show.
+  const hasPrices = groups.some((g) => g.rows.some((r) => r.price));
+
   return (
     <div className="space-y-12">
       {groups.map((group) => (
@@ -23,7 +25,7 @@ export function PricingTable({ groups }: { groups: PriceGroup[] }) {
           </h2>
           <table className="mt-5 w-full border-collapse text-left">
             <caption className="sr-only">
-              Orientační ceník: {group.title}
+              Přehled účtovaných prací: {group.title}
             </caption>
             <thead>
               <tr className="border-y border-ink/15">
@@ -32,22 +34,24 @@ export function PricingTable({ groups }: { groups: PriceGroup[] }) {
                 </th>
                 <th
                   scope="col"
-                  className="spec-label hidden py-3 font-normal text-ink/65 sm:table-cell"
-                >
-                  Jednotka
-                </th>
-                <th
-                  scope="col"
                   className="spec-label py-3 text-right font-normal text-ink/65"
                 >
-                  Cena
+                  Jak se účtuje
                 </th>
+                {hasPrices && (
+                  <th
+                    scope="col"
+                    className="spec-label py-3 pl-6 text-right font-normal text-ink/65"
+                  >
+                    Cena
+                  </th>
+                )}
               </tr>
             </thead>
             <tbody>
               {group.rows.map((row) => (
                 <tr key={row.item} className="border-b border-ink/10 align-top">
-                  <th scope="row" className="py-4 pr-4 font-normal">
+                  <th scope="row" className="py-4 pr-6 font-normal">
                     <span className="block text-[15px] font-medium text-ink">
                       {row.item}
                     </span>
@@ -56,21 +60,15 @@ export function PricingTable({ groups }: { groups: PriceGroup[] }) {
                         {row.note}
                       </span>
                     )}
-                    <span className="mt-1 block font-mono text-[11px] uppercase tracking-[0.14em] text-ink/65 sm:hidden">
-                      {row.unit}
-                    </span>
                   </th>
-                  <td className="hidden py-4 font-mono text-[12px] uppercase tracking-[0.12em] text-ink/65 sm:table-cell">
+                  <td className="py-4 text-right font-mono text-[12px] uppercase tracking-[0.12em] text-ink/65">
                     {row.unit}
                   </td>
-                  <td
-                    className={cn(
-                      "py-4 text-right font-mono text-[13px]",
-                      row.price ? "text-ink" : "text-copper-deep"
-                    )}
-                  >
-                    {row.price ?? "[PLACEHOLDER]"}
-                  </td>
+                  {hasPrices && (
+                    <td className="py-4 pl-6 text-right font-mono text-[13px] text-ink">
+                      {row.price ?? "dle domluvy"}
+                    </td>
+                  )}
                 </tr>
               ))}
             </tbody>

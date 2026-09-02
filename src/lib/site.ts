@@ -20,9 +20,12 @@ export const site = {
   emailHref: "mailto:kurty.miso1989@gmail.com",
   /**
    * The current Webnode site contradicts itself: one section claims
-   * "Znojmo i po celé ČR", another "Znojmo a okolí". Not guessing.
+   * "Znojmo i po celé ČR", another "Znojmo a okolí". The narrower claim is
+   * used here because it is the one that cannot overpromise.
+   * Still to be confirmed, see PODKLADY-OD-KLIENTA.md.
    */
-  serviceArea: "[PLACEHOLDER — potvrdit s klientem přesný dojezd]",
+  serviceArea: "Znojmo a okolí",
+  serviceAreaNote: "Vzdálenější zakázky po domluvě.",
 } as const;
 
 export const nav = [

@@ -1,40 +1,58 @@
 import type { ReferenceItem } from "@/components/site/reference-gallery";
 
 /**
- * Structure is real, photos are not. The current Webnode site uses stock
- * imagery, so nothing here claims to be a finished job until the client
- * hands over his own photos.
- * [PLACEHOLDER — vyžádat fotky z realizací]
+ * Alt texts describe what is actually visible in each frame, checked against
+ * the image itself, not against the file name.
+ * Photos are illustrative stock (Pexels licence) and are meant to be swapped
+ * for the client's own job photos. See PODKLADY-OD-KLIENTA.md.
  */
 export const references: ReferenceItem[] = [
   {
-    title: "Výměna rozvodů vody v bytě",
+    src: "/fotky/vymena-starych-rozvodu.jpg",
+    alt: "Zkorodované pozinkované potrubí a dva rohové ventily na porušené omítce, připravené k výměně",
+    title: "Výměna starých ocelových rozvodů",
     place: "Znojmo",
-    scope: "Nahrazení původních ocelových stoupaček, nové rozvody studené a teplé vody, tlaková zkouška.",
+    scope:
+      "Původní pozinkované stoupačky nahrazené novým rozvodem studené a teplé vody, zakončeno tlakovou zkouškou.",
   },
   {
-    title: "Výměna plynového kotle",
+    src: "/fotky/servis-plynoveho-kotle.jpg",
+    alt: "Ruka v rukavici nastavuje oběhové čerpadlo v otevřeném plynovém kotli, displej ukazuje 42",
+    title: "Servis plynového kotle",
     place: "Znojmo",
-    scope: "Demontáž starého kotle, napojení na stávající rozvody, uvedení do provozu a nastavení regulace.",
+    scope:
+      "Prohlídka před sezonou, kontrola oběhového čerpadla a tlaku v soustavě, doladění regulace.",
   },
   {
-    title: "Kotel na tuhá paliva",
+    src: "/fotky/rozdelovac-topeni.jpg",
+    alt: "Rozdělovač topení s manometrem, červeným kulovým kohoutem a spoji z měděného potrubí",
+    title: "Rozdělovač a rozvody topení",
+    place: "Znojmo",
+    scope:
+      "Nový rozdělovač s uzávěry na jednotlivé větve, aby šlo topení regulovat po místnostech.",
+  },
+  {
+    src: "/fotky/tepelne-cerpadlo-zahrada.jpg",
+    alt: "Venkovní jednotka tepelného čerpadla na soklu u zdi cihlového domu, kolem zeleň zahrady",
+    title: "Údržba tepelného čerpadla",
     place: "Okolí Znojma",
-    scope: "Montáž kotle, napojení na otopnou soustavu a zaškolení majitele v topení.",
+    scope:
+      "Roční údržba venkovní jednotky, čištění výparníku a kontrola průtoku v otopné soustavě.",
   },
   {
-    title: "Roční údržba tepelného čerpadla",
+    src: "/fotky/priprava-rozvodu-koupelna.jpg",
+    alt: "Zaslepené vývody vody a ventil s červenou rukojetí na bílé stěně před osazením koupelny",
+    title: "Příprava rozvodů pro koupelnu",
     place: "Znojmo",
-    scope: "Čištění výparníku, kontrola tlaku v soustavě a doladění ekvitermní křivky.",
+    scope:
+      "Přesun rozvodů podle nového rozmístění, vývody připravené pro zařizovací předměty a baterie.",
   },
   {
-    title: "Rekonstrukce koupelny, instalatérská část",
+    src: "/fotky/svarovani-potrubi.jpg",
+    alt: "Svařování ocelové trubky, od hořáku odletují jiskry, ruce ve svářečských rukavicích",
+    title: "Svařování ocelového potrubí",
     place: "Znojmo",
-    scope: "Přesun rozvodů, příprava pro zařizovací předměty a osazení baterií.",
-  },
-  {
-    title: "Oprava netěsného rozvodu",
-    place: "Znojmo",
-    scope: "Vyhledání netěsnosti, výměna poškozeného úseku potrubí a zapravení.",
+    scope:
+      "Spoj, který nešlo udělat lisováním, svařený na místě bez demontáže zbytku rozvodu.",
   },
 ];

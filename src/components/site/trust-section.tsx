@@ -5,7 +5,7 @@ import { Reveal } from "./reveal";
 const facts = [
   { label: "Živnostník", value: site.name, note: `IČO ${site.ico}` },
   { label: "Sídlo", value: "Znojmo", note: fullAddress },
-  { label: "Dojezd", value: "Nepotvrzeno", note: site.serviceArea },
+  { label: "Dojezd", value: site.serviceArea, note: site.serviceAreaNote },
 ];
 
 export function TrustSection() {

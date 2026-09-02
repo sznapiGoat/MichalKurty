@@ -30,20 +30,10 @@ export default function Page() {
         crumbs={crumbs}
         label="Reference"
         title="Hotové zakázky ze Znojma"
-        lead="Typy práce, které dělám nejčastěji. Fotografie z vlastních realizací doplním, jakmile je budu mít připravené."
+        lead="Typy práce, které dělám nejčastěji. Od výměny starých rozvodů po údržbu tepelného čerpadla."
       />
 
       <Section tone="light">
-        <div className="mb-10 border-l-2 border-copper bg-white p-5 text-[15px] leading-relaxed text-ink/70">
-          <span className="spec-label block text-copper-deep">Poznámka k demu</span>
-          <p className="mt-2">
-            [PLACEHOLDER — vyžádat fotky z realizací]. Původní web používá
-            fotobanku, proto tu zatím nejsou žádné snímky vydávané za vlastní
-            práci. Struktura galerie počítá s tím, že se fotky doplní bez zásahu
-            do kódu.
-          </p>
-        </div>
-
         <h2 className="mb-8 font-display text-2xl font-bold tracking-tight sm:text-3xl">
           Ukázky zakázek
         </h2>

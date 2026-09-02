@@ -43,6 +43,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
         label={service.card}
         title={service.h1}
         lead={service.lede}
+        photo={service.photo}
       />
 
       <Section tone="paper">

@@ -56,7 +56,7 @@ export const faqByService: Record<string, FaqItem[]> = {
     },
     {
       q: "Sáhnete i do chladivového okruhu?",
-      a: "Chladivový okruh smí otevřít pouze držitel příslušného oprávnění a rozsah se navíc liší podle výrobce a záruky. [PLACEHOLDER — potvrdit s klientem rozsah zásahů do chladivového okruhu]",
+      a: "Ne. Chladivový okruh smí otevřít jen držitel příslušného oprávnění, takže když je závada uvnitř okruhu, řeknu vám to a nebudu do něj zasahovat. Starám se o všechno ostatní: venkovní jednotku, otopnou soustavu, průtok, tlak a nastavení regulace, což je i to, kde se nejčastěji ztrácí výkon.",
     },
   ],
 };

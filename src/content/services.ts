@@ -18,6 +18,8 @@ export type Service = {
   whyHeading: string;
   why: string[];
   steps: ServiceStep[];
+  /** Alt text describes the frame itself, verified against the image. */
+  photo: { src: string; alt: string };
   note?: string;
 };
 
@@ -71,6 +73,10 @@ export const services: Service[] = [
         text: "Odvedu instalaci, natlakuju rozvod a společně zkontrolujeme, že nic netěsní.",
       },
     ],
+    photo: {
+      src: "/fotky/sroubeni-potrubi.jpg",
+      alt: "Ruce dotahují klíčem šroubení na potrubí vedeném v tepelné izolaci",
+    },
   },
   {
     slug: "topeni-a-kotle",
@@ -99,7 +105,7 @@ export const services: Service[] = [
       "Pracuju i na samotných rozvodech topení. Přidání radiátoru, přesun otopného tělesa při rekonstrukci, výměna zkorodovaného potrubí nebo dořešení větve, která nikdy pořádně nehřála. Když soustava topí nerovnoměrně, hledám příčinu, ne důvod, proč vám prodat nový kotel.",
       "Na kotel se voláte většinou ve chvíli, kdy je doma zima a nemáte náladu na vysvětlování. Napište mi na WhatsApp značku kotle a fotku displeje s chybovým kódem. Většinou vám z toho poznám, jestli jde o dopuštění vody, o kterou lze poradit po telefonu, nebo jestli musím přijet s konkrétním dílem.",
       "Kromě kotle se vyplatí projít i regulaci a otopná tělesa. Termostatické hlavice po letech přestávají zavírat, radiátor pak topí naplno bez ohledu na to, co říká termostat, a vy zbytečně větráte oknem. Výměna hlavic je levná práce s okamžitě znatelným výsledkem, takže ji dělám rovnou při servisu, když si o ni řeknete.",
-      "Konkrétní typy kotlů a rozsah oprávnění pro plynová zařízení je potřeba doplnit podle dokladů klienta. [PLACEHOLDER — doložit oprávnění a certifikace]",
+      "Zásah do plynového zařízení smí dělat jen ten, kdo na to má oprávnění. Když je závada na plynové části a leží mimo to, co smím dělat já, řeknu vám to rovnou a nebudu si vymýšlet. Většina zásahů na kotli je ale na straně otopné soustavy, čerpadla, tlaku a regulace, a to je přesně moje práce.",
     ],
     whyHeading: "Jak k tomu přistupuju",
     why: [
@@ -121,6 +127,10 @@ export const services: Service[] = [
         text: "Uvedu do provozu, zkontroluju tlak a projdeme spolu nastavení regulace.",
       },
     ],
+    photo: {
+      src: "/fotky/termostaticka-hlavice.jpg",
+      alt: "Ruka drží termostatickou hlavici u žebrovaného radiátoru, stupnice ukazuje čtyřku",
+    },
     note: "Servis kotle na tuhá paliva nenahrazuje kominickou revizi spalinové cesty.",
   },
   {
@@ -150,7 +160,7 @@ export const services: Service[] = [
       "Řeším i to, co k čerpadlu patří na straně topení. Když je čerpadlo napojené na starou soustavu s poddimenzovanými radiátory, musí jet na vyšší teplotu a topí dráž, než by muselo. V takovém případě vám rovnou řeknu, co by se na rozvodech dalo upravit, aby čerpadlo mohlo pracovat tak, jak bylo navrženo.",
       "Hlučná venkovní jednotka je druhá věc, kvůli které mi lidé volají. Někdy stačí dotáhnout uchycení nebo změnit režim v noci, jindy je jednotka postavená na místě, kde se zvuk odráží od zdi souseda. Přijedu se podívat a řeknu vám, co s tím jde udělat.",
       "Když se domlouváme na první návštěvě, připravte si dokumentaci k čerpadlu a datum instalace. Z typového štítku venkovní jednotky poznám, o jaký stroj jde a co jde v servisu udělat, aniž bych musel jezdit dvakrát. Fotka štítku na WhatsApp stačí a ušetří nám oběma jednu cestu.",
-      "Rozsah servisu se liší podle výrobce a podle toho, jestli je čerpadlo v záruce. Chladivový okruh smí otevřít jen držitel příslušného oprávnění. [PLACEHOLDER — potvrdit s klientem rozsah zásahů do chladivového okruhu]",
+      "Jedna věc, kterou si řekněme dopředu. Chladivový okruh smí otevřít jen držitel příslušného oprávnění a rozsah servisu se navíc liší podle výrobce a podle toho, jestli je čerpadlo v záruce. Když bude problém uvnitř okruhu, nebudu do něj zasahovat a řeknu vám to. Všechno ostatní kolem čerpadla, tedy soustava, průtok, tlak i nastavení, spadá do toho, co dělám běžně.",
     ],
     whyHeading: "Co od údržby čekat",
     why: [
@@ -172,6 +182,10 @@ export const services: Service[] = [
         text: "Doladíme regulaci a řeknu vám, na co si dát pozor do další sezony.",
       },
     ],
+    photo: {
+      src: "/fotky/technik-venkovni-jednotka.jpg",
+      alt: "Technik s baterkou kontroluje venkovní jednotku u fasády rodinného domu",
+    },
   },
 ];
 

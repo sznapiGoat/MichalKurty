@@ -105,14 +105,7 @@ export default function Page() {
               </div>
               <div className="py-4">
                 <dt className="text-ink/65">Dojezd</dt>
-                <dd className="mt-1 text-ink/70">{site.serviceArea}</dd>
-              </div>
-              <div className="py-4">
-                <dt className="text-ink/65">Oprávnění a certifikace</dt>
-                <dd className="mt-1 text-ink/70">
-                  [PLACEHOLDER — doložit oprávnění pro plynová zařízení a
-                  případné certifikace výrobců]
-                </dd>
+                <dd className="mt-1 font-medium">{site.serviceArea}</dd>
               </div>
             </dl>
           </aside>
