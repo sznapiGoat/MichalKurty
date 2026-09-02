@@ -34,7 +34,7 @@ export default function Page() {
       <Section tone="paper">
         <div className="grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
           <div>
-            <h2 className="spec-label text-ink/40">Přímé spojení</h2>
+            <h2 className="spec-label text-ink/65">Přímé spojení</h2>
             <ul className="mt-6 space-y-4">
               <li>
                 <a
@@ -43,7 +43,7 @@ export default function Page() {
                 >
                   <Phone className="size-6 shrink-0 text-copper-deep" aria-hidden />
                   <span>
-                    <span className="spec-label block text-ink/40">Telefon</span>
+                    <span className="spec-label block text-ink/65">Telefon</span>
                     <span className="mt-1 block font-display text-2xl font-bold tracking-tight">
                       {site.phone}
                     </span>
@@ -57,9 +57,9 @@ export default function Page() {
                   rel="noopener noreferrer"
                   className="flex items-center gap-5 border border-[#1FA855]/35 bg-[#1FA855]/[0.06] p-6 transition-colors hover:border-[#1FA855]"
                 >
-                  <WhatsAppIcon className="size-6 shrink-0 text-[#178A45]" />
+                  <WhatsAppIcon className="size-6 shrink-0 text-[#116932]" />
                   <span>
-                    <span className="spec-label block text-ink/40">WhatsApp</span>
+                    <span className="spec-label block text-ink/65">WhatsApp</span>
                     <span className="mt-1 block font-display text-2xl font-bold tracking-tight">
                       Poslat zprávu
                     </span>
@@ -76,7 +76,7 @@ export default function Page() {
                 >
                   <Mail className="size-6 shrink-0 text-copper-deep" aria-hidden />
                   <span className="min-w-0">
-                    <span className="spec-label block text-ink/40">E-mail</span>
+                    <span className="spec-label block text-ink/65">E-mail</span>
                     <span className="mt-1 block break-all font-display text-lg font-bold tracking-tight">
                       {site.email}
                     </span>
@@ -87,29 +87,29 @@ export default function Page() {
           </div>
 
           <div>
-            <h2 className="spec-label text-ink/40">Fakturační údaje</h2>
+            <h2 className="spec-label text-ink/65">Fakturační údaje</h2>
             <dl className="mt-6 divide-y divide-ink/10 border-y border-ink/10 text-[15px]">
               <div className="py-4">
-                <dt className="text-ink/50">Jméno</dt>
+                <dt className="text-ink/65">Jméno</dt>
                 <dd className="mt-1 font-medium">{site.name}</dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">Adresa</dt>
+                <dt className="text-ink/65">Adresa</dt>
                 <dd className="mt-1 flex items-start gap-2 font-medium">
                   <MapPin className="mt-1 size-4 shrink-0 text-copper" aria-hidden />
                   {fullAddress}
                 </dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">IČO</dt>
+                <dt className="text-ink/65">IČO</dt>
                 <dd className="mt-1 font-mono">{site.ico}</dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">Dojezd</dt>
+                <dt className="text-ink/65">Dojezd</dt>
                 <dd className="mt-1 text-ink/70">{site.serviceArea}</dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">Kdy volat</dt>
+                <dt className="text-ink/65">Kdy volat</dt>
                 <dd className="mt-1 text-ink/70">
                   [PLACEHOLDER — potvrdit pracovní dobu a dostupnost o víkendech]
                 </dd>

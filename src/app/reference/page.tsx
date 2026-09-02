@@ -44,10 +44,13 @@ export default function Page() {
           </p>
         </div>
 
+        <h2 className="mb-8 font-display text-2xl font-bold tracking-tight sm:text-3xl">
+          Ukázky zakázek
+        </h2>
         <ReferenceGallery items={references} />
 
         <div className="mt-14 border-t border-ink/10 pt-10">
-          <h2 className="spec-label text-ink/40">Podle typu práce</h2>
+          <h2 className="spec-label text-ink/65">Podle typu práce</h2>
           <ul className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
             {services.map((s) => (
               <li key={s.slug}>

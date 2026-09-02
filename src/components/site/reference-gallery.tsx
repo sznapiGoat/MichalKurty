@@ -28,7 +28,7 @@ export function ReferenceGallery({ items }: { items: ReferenceItem[] }) {
             )}
           </div>
           <div className="p-5">
-            <p className="spec-label text-ink/40">{item.place}</p>
+            <p className="spec-label text-ink/65">{item.place}</p>
             <h3 className="mt-2 font-display text-lg font-bold tracking-tight">
               {item.title}
             </h3>
@@ -52,7 +52,7 @@ function PhotoSlot() {
         <line x1="0" y1="0" x2="100" y2="100" stroke="currentColor" strokeWidth="0.4" />
         <line x1="100" y1="0" x2="0" y2="100" stroke="currentColor" strokeWidth="0.4" />
       </svg>
-      <span className="relative bg-mist-200 px-3 text-center font-mono text-[10px] uppercase leading-relaxed tracking-[0.16em] text-ink/45">
+      <span className="relative bg-mist-200 px-3 text-center font-mono text-[10px] uppercase leading-relaxed tracking-[0.16em] text-ink/70">
         [PLACEHOLDER
         <br />
         foto z realizace]

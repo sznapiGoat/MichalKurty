@@ -36,14 +36,14 @@ export function Hero() {
               href={site.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-14 items-center justify-center gap-3 border border-[#1FA855] px-7 font-mono text-sm uppercase tracking-[0.14em] text-[#3FCC7B] transition-colors hover:bg-[#1FA855] hover:text-white"
+              className="inline-flex h-14 items-center justify-center gap-3 border border-[#3FCC7B] px-7 font-mono text-sm uppercase tracking-[0.14em] text-[#3FCC7B] transition-colors hover:bg-[#15803D] hover:text-white"
             >
               <WhatsAppIcon className="size-[18px]" />
               Napsat na WhatsApp
             </a>
           </div>
 
-          <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.16em] text-mist-600">
+          <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.16em] text-mist-400">
             Dojezd: {site.serviceArea}
           </p>
 

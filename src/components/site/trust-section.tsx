@@ -46,7 +46,7 @@ export function TrustSection() {
           <dl className="divide-y divide-ink/10 border-y border-ink/10">
             {facts.map((f) => (
               <div key={f.label} className="grid grid-cols-[100px_1fr] gap-6 py-6">
-                <dt className="spec-label pt-1 text-ink/40">{f.label}</dt>
+                <dt className="spec-label pt-1 text-ink/65">{f.label}</dt>
                 <dd>
                   <span className="block font-display text-lg font-bold tracking-tight">
                     {f.value}

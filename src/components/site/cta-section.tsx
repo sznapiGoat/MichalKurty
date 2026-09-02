@@ -38,7 +38,7 @@ export function CTASection({
             href={site.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex h-14 items-center justify-center gap-3 bg-[#1FA855] px-8 font-mono text-sm uppercase tracking-[0.14em] text-white transition-colors hover:bg-[#178A45]"
+            className="inline-flex h-14 items-center justify-center gap-3 bg-[#15803D] px-8 font-mono text-sm uppercase tracking-[0.14em] text-white transition-colors hover:bg-[#116932]"
           >
             <WhatsAppIcon className="size-[18px]" />
             WhatsApp

@@ -74,7 +74,7 @@ export default function Page() {
           <WhatsAppCTA text="Nevíte, do které položky vaše práce spadá? Pošlete fotku a napíšu vám odhad." />
 
           <div className="border-t border-ink/10 pt-8">
-            <h2 className="spec-label text-ink/40">Ceny podle služby</h2>
+            <h2 className="spec-label text-ink/65">Ceny podle služby</h2>
             <ul className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
               {services.map((s) => (
                 <li key={s.slug}>

@@ -23,7 +23,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className="spec-label text-mist-600">Kontakt</h2>
+          <h2 className="spec-label text-mist-400">Kontakt</h2>
           <ul className="mt-5 space-y-3 text-[15px]">
             <li>
               <a href={site.phoneHref} className="flex items-center gap-3 hover:text-copper">
@@ -60,7 +60,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className="spec-label text-mist-600">Stránky</h2>
+          <h2 className="spec-label text-mist-400">Stránky</h2>
           <ul className="mt-5 space-y-3 text-[15px]">
             <li>
               <Link href="/" className="text-mist-400 hover:text-copper">
@@ -79,7 +79,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="container flex flex-col gap-2 py-6 font-mono text-[11px] uppercase tracking-[0.14em] text-mist-600 md:flex-row md:items-center md:justify-between">
+        <div className="container flex flex-col gap-2 py-6 font-mono text-[11px] uppercase tracking-[0.14em] text-mist-400 md:flex-row md:items-center md:justify-between">
           <p>© {new Date().getFullYear()} Michal Kurty, IČO {site.ico}</p>
           <p>Znojmo, Jihomoravský kraj</p>
         </div>

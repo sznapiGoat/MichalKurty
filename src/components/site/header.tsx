@@ -24,9 +24,9 @@ export function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-ink/95 supports-[backdrop-filter]:bg-ink/80 supports-[backdrop-filter]:backdrop-blur-md">
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-ink/95 supports-[backdrop-filter]:bg-ink/92 supports-[backdrop-filter]:backdrop-blur-md">
         <div className="container flex h-[72px] items-center justify-between gap-6">
-          <Link href="/" className="group flex items-center gap-3" aria-label="Michal Kurty, úvodní strana">
+          <Link href="/" className="group flex items-center gap-3">
             <LogoMark className="size-9 shrink-0 text-copper transition-colors group-hover:text-copper-bright" />
             <span className="leading-none">
               <span className="block font-display text-[15px] font-bold tracking-tight text-white">
@@ -72,7 +72,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Napsat na WhatsApp"
-              className="flex size-11 items-center justify-center border border-white/15 text-mist transition-colors hover:border-[#1FA855] hover:text-[#1FA855]"
+              className="flex size-11 items-center justify-center border border-white/15 text-mist transition-colors hover:border-[#3FCC7B] hover:text-[#3FCC7B]"
             >
               <WhatsAppIcon className="size-[19px]" />
             </a>
@@ -131,7 +131,7 @@ export function Header() {
               href={site.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-14 items-center justify-center gap-2 bg-[#1FA855] font-mono text-sm uppercase tracking-[0.14em] text-white"
+              className="flex h-14 items-center justify-center gap-2 bg-[#15803D] font-mono text-sm uppercase tracking-[0.14em] text-white"
             >
               <WhatsAppIcon className="size-[18px]" /> WhatsApp
             </a>

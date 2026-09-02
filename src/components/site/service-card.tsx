@@ -24,7 +24,7 @@ export function ServiceCard({ service }: { service: Service }) {
 
       <span className="flex items-center justify-between">
         <Icon className="size-7 text-copper-deep" aria-hidden strokeWidth={1.5} />
-        <span className="spec-label text-ink/35">{service.card}</span>
+        <span className="spec-label text-ink/60">{service.card}</span>
       </span>
 
       <h3 className="mt-7 font-display text-2xl font-bold tracking-tight">

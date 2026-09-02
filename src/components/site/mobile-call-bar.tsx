@@ -22,7 +22,7 @@ export function MobileCallBar() {
           href={site.whatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex h-16 items-center justify-center gap-2 bg-[#1FA855] font-mono text-[13px] uppercase tracking-[0.14em] text-white"
+          className="flex h-16 items-center justify-center gap-2 bg-[#15803D] font-mono text-[13px] uppercase tracking-[0.14em] text-white"
         >
           <WhatsAppIcon className="size-[18px]" />
           WhatsApp

@@ -4,7 +4,7 @@ import type { Crumb } from "@/lib/seo";
 export function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
   return (
     <nav aria-label="Drobečková navigace">
-      <ol className="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-mist-600">
+      <ol className="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-mist-400">
         {crumbs.map((c, i) => {
           const last = i === crumbs.length - 1;
           return (

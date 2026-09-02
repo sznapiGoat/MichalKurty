@@ -59,7 +59,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
           </div>
 
           <aside className="lg:pt-2">
-            <h2 className="spec-label text-ink/40">Co pod to spadá</h2>
+            <h2 className="spec-label text-ink/65">Co pod to spadá</h2>
             <ul className="mt-5 divide-y divide-ink/10 border-y border-ink/10">
               {service.scope.map((item) => (
                 <li key={item} className="flex gap-3 py-3.5 text-[15px] text-ink/75">

@@ -81,22 +81,22 @@ export default function Page() {
           </div>
 
           <aside>
-            <h2 className="spec-label text-ink/40">Údaje</h2>
+            <h2 className="spec-label text-ink/65">Údaje</h2>
             <dl className="mt-5 divide-y divide-ink/10 border-y border-ink/10 text-[15px]">
               <div className="py-4">
-                <dt className="text-ink/50">Jméno</dt>
+                <dt className="text-ink/65">Jméno</dt>
                 <dd className="mt-1 font-medium">{site.name}</dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">IČO</dt>
+                <dt className="text-ink/65">IČO</dt>
                 <dd className="mt-1 font-mono">{site.ico}</dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">Sídlo</dt>
+                <dt className="text-ink/65">Sídlo</dt>
                 <dd className="mt-1 font-medium">{fullAddress}</dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">Telefon</dt>
+                <dt className="text-ink/65">Telefon</dt>
                 <dd className="mt-1">
                   <a href={site.phoneHref} className="font-medium hover:text-copper-deep">
                     {site.phone}
@@ -104,11 +104,11 @@ export default function Page() {
                 </dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">Dojezd</dt>
+                <dt className="text-ink/65">Dojezd</dt>
                 <dd className="mt-1 text-ink/70">{site.serviceArea}</dd>
               </div>
               <div className="py-4">
-                <dt className="text-ink/50">Oprávnění a certifikace</dt>
+                <dt className="text-ink/65">Oprávnění a certifikace</dt>
                 <dd className="mt-1 text-ink/70">
                   [PLACEHOLDER — doložit oprávnění pro plynová zařízení a
                   případné certifikace výrobců]
@@ -135,7 +135,7 @@ export default function Page() {
         </ul>
 
         <div className="mt-14 border-t border-ink/10 pt-10">
-          <h2 className="spec-label text-ink/40">Kam dál</h2>
+          <h2 className="spec-label text-ink/65">Kam dál</h2>
           <ul className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
             {services.map((s) => (
               <li key={s.slug}>

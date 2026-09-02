@@ -18,27 +18,27 @@ export function PricingTable({ groups }: { groups: PriceGroup[] }) {
     <div className="space-y-12">
       {groups.map((group) => (
         <div key={group.title}>
-          <h3 className="font-display text-xl font-bold tracking-tight">
+          <h2 className="font-display text-xl font-bold tracking-tight">
             {group.title}
-          </h3>
+          </h2>
           <table className="mt-5 w-full border-collapse text-left">
             <caption className="sr-only">
               Orientační ceník: {group.title}
             </caption>
             <thead>
               <tr className="border-y border-ink/15">
-                <th scope="col" className="spec-label py-3 font-normal text-ink/40">
+                <th scope="col" className="spec-label py-3 font-normal text-ink/65">
                   Úkon
                 </th>
                 <th
                   scope="col"
-                  className="spec-label hidden py-3 font-normal text-ink/40 sm:table-cell"
+                  className="spec-label hidden py-3 font-normal text-ink/65 sm:table-cell"
                 >
                   Jednotka
                 </th>
                 <th
                   scope="col"
-                  className="spec-label py-3 text-right font-normal text-ink/40"
+                  className="spec-label py-3 text-right font-normal text-ink/65"
                 >
                   Cena
                 </th>
@@ -52,15 +52,15 @@ export function PricingTable({ groups }: { groups: PriceGroup[] }) {
                       {row.item}
                     </span>
                     {row.note && (
-                      <span className="mt-1 block text-[13px] text-ink/55">
+                      <span className="mt-1 block text-[13px] text-ink/70">
                         {row.note}
                       </span>
                     )}
-                    <span className="mt-1 block font-mono text-[11px] uppercase tracking-[0.14em] text-ink/40 sm:hidden">
+                    <span className="mt-1 block font-mono text-[11px] uppercase tracking-[0.14em] text-ink/65 sm:hidden">
                       {row.unit}
                     </span>
                   </th>
-                  <td className="hidden py-4 font-mono text-[12px] uppercase tracking-[0.12em] text-ink/50 sm:table-cell">
+                  <td className="hidden py-4 font-mono text-[12px] uppercase tracking-[0.12em] text-ink/65 sm:table-cell">
                     {row.unit}
                   </td>
                   <td

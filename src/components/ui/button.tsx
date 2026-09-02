@@ -13,7 +13,7 @@ const buttonVariants = cva(
           "border border-copper/60 text-copper hover:border-copper hover:bg-copper/10",
         ghostDark:
           "border border-white/15 text-mist hover:border-white/40 hover:text-white",
-        whatsapp: "bg-[#1FA855] text-white hover:bg-[#178A45]",
+        whatsapp: "bg-[#15803D] text-white hover:bg-[#116932]",
       },
       size: {
         default: "h-12 px-6",
