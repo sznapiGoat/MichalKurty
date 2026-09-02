@@ -53,7 +53,7 @@ export default function HomePage() {
           <SectionHead
             label="Reference"
             title="Co mám za sebou"
-            lead="Ukázky typických zakázek ze Znojma a okolí. Fotografie doplním z vlastních realizací."
+            lead="Ukázky typických zakázek ze Znojma a okolí. Od výměny starých rozvodů po údržbu tepelného čerpadla."
           />
           <Link
             href="/reference"

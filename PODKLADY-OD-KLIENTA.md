@@ -103,12 +103,34 @@ zatím u toho není vidět žádný obličej.
 servisních stránek. Fotky se vyměňují v `src/content/references.ts` a
 `src/content/services.ts`, kód se měnit nemusí.
 
-Poznámka k jedné fotce: na snímku technika u venkovní jednotky je vidět logo
-výrobce Carrier. Až budou vlastní fotky, tahle by měla jít pryč jako první.
+Poznámky ke dvěma konkrétním fotkám:
+
+- Na snímku technika u venkovní jednotky je vidět logo výrobce Carrier. Až
+  budou vlastní fotky, tahle by měla jít pryč jako první.
+- Na stránce `/o-nas` je u vašeho textu fotka řemeslníka s vrtačkou. Není na ní
+  vidět obličej, takže netvrdí, že jste to vy, ale čtenář si to spojí. Tahle
+  fotka existuje jen proto, že zatím není vaše. Vyměňte ji za sebe, i kdyby to
+  byl mobilní snímek u rozdělané práce.
 
 ---
 
-## 5. Pracovní doba
+## 5. Jak dlouho v oboru děláte
+
+**Stav:** web nikde neuvádí počet let ani počet zakázek.
+
+**Proč se ptám:** v obchodním rejstříku je vaše živnost zapsaná od 31. ledna
+2025. To ale nic neříká o tom, jak dlouho řemeslo děláte, protože předtím jste
+mohl léta pracovat u někoho jiného. Napsat na web „patnáct let praxe" bych mohl
+jen na základě toho, co mi řeknete.
+
+**Co potřebuju:** od kdy se řemeslu věnujete, ať už na sebe nebo pro někoho.
+Jestli je to hodně let, patří to na web nahoru. Jestli je to krátce, nechme to
+být a stavějme na tom, že telefon zvedáte vy a práci děláte vy, což je věc,
+kterou velké firmy nabídnout neumí.
+
+---
+
+## 6. Pracovní doba
 
 **Stav:** na `/kontakt` stojí „Kdykoliv. Když nezvednu, jsem u zakázky a ozvu se
 hned, jak to půjde."
@@ -123,7 +145,7 @@ na web hodně viditelně, protože to je věc, za kterou lidé rádi zaplatí v�
 
 ---
 
-## 6. Věci, které by webu pomohly, ale nejsou nutné
+## 7. Věci, které by webu pomohly, ale nejsou nutné
 
 **Google recenze.** Máte profil na Google? U řemeslníka je hodnocení nejsilnější
 argument, jaký na web můžete dát, silnější než jakýkoliv text, který napíšu já.

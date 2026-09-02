@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site, fullAddress } from "@/lib/site";
 import { Reveal } from "./reveal";
+import { Signature } from "./signature";
 
 const facts = [
   { label: "Živnostník", value: site.name, note: `IČO ${site.ico}` },
@@ -33,6 +34,8 @@ export function TrustSection() {
               přes půl kraje.
             </p>
           </div>
+          <Signature className="mt-8" />
+
           <Link
             href="/o-nas"
             className="mt-8 inline-flex items-center gap-2 font-mono text-[12px] uppercase tracking-[0.14em] text-copper-deep hover:text-copper"

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { services } from "@/content/services";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
@@ -7,6 +8,7 @@ import { CTASection } from "@/components/site/cta-section";
 import { JsonLd } from "@/components/site/jsonld";
 import { PageHeader } from "@/components/site/page-header";
 import { Section, SectionHead } from "@/components/site/section";
+import { Signature } from "@/components/site/signature";
 
 export const metadata: Metadata = pageMetadata({
   title: "O mně | Michal Kurty, vodoinstalatér a topenář Znojmo",
@@ -78,9 +80,23 @@ export default function Page() {
               rozvody tak, abych se k nim za dva roky nemusel vracet, a po sobě
               uklidím.
             </p>
+            <p>
+              Když zavoláte na číslo dole, zvedne ho ten člověk, který vám tohle
+              píše. Když to nestihnu, jsem u zakázky a ozvu se zpátky.
+            </p>
+            <Signature className="mt-10" />
           </div>
 
           <aside>
+            <div className="relative mb-10 aspect-[4/5] w-full overflow-hidden">
+              <Image
+                src="/fotky/prace-s-naradim.jpg"
+                alt="Řemeslník v pracovních montérkách drží aku vrtačku, záběr od pasu nahoru"
+                fill
+                sizes="(max-width: 1024px) 100vw, 32vw"
+                className="object-cover"
+              />
+            </div>
             <h2 className="spec-label text-ink/65">Údaje</h2>
             <dl className="mt-5 divide-y divide-ink/10 border-y border-ink/10 text-[15px]">
               <div className="py-4">

@@ -54,7 +54,7 @@ export function PageHeader({
         >
           <div className="min-w-0">
             <p className="spec-label text-copper">{label}</p>
-            <h1 className="mt-4 max-w-3xl break-words font-display text-[2rem] font-extrabold text-white display-tight sm:text-[2.9rem] md:text-5xl lg:text-[3.5rem]">
+            <h1 className="mt-4 max-w-3xl break-words font-display text-[1.75rem] font-extrabold text-white display-tight sm:text-[2.9rem] md:text-5xl lg:text-[3rem] xl:text-[3.5rem]">
               {title}
             </h1>
             {lead && (
