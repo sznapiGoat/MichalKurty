@@ -10,7 +10,7 @@ export function MobileCallBar() {
   return (
     <>
       <div aria-hidden className="h-[64px] md:hidden" />
-      <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-white/10 bg-ink md:hidden">
+      <aside aria-label="Rychlý kontakt" className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-white/10 bg-ink md:hidden">
         <a
           href={site.phoneHref}
           className="flex h-16 items-center justify-center gap-2 bg-copper font-mono text-[13px] uppercase tracking-[0.14em] text-ink"
@@ -27,7 +27,7 @@ export function MobileCallBar() {
           <WhatsAppIcon className="size-[18px]" />
           WhatsApp
         </a>
-      </div>
+      </aside>
     </>
   );
 }
