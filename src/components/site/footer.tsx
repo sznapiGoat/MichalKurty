@@ -24,9 +24,9 @@ export function Footer() {
 
         <div>
           <h2 className="spec-label text-mist-400">Kontakt</h2>
-          <ul className="mt-5 space-y-3 text-[15px]">
+          <ul className="mt-4 space-y-0 text-[15px]">
             <li>
-              <a href={site.phoneHref} className="flex items-center gap-3 hover:text-copper">
+              <a href={site.phoneHref} className="flex min-h-11 items-center gap-3 hover:text-copper">
                 <Phone className="size-4 shrink-0 text-copper" aria-hidden />
                 {site.phone}
               </a>
@@ -36,14 +36,14 @@ export function Footer() {
                 href={site.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 hover:text-copper"
+                className="flex min-h-11 items-center gap-3 hover:text-copper"
               >
                 <WhatsAppIcon className="size-4 shrink-0 text-copper" />
                 WhatsApp
               </a>
             </li>
             <li>
-              <a href={site.emailHref} className="flex items-center gap-3 break-all hover:text-copper">
+              <a href={site.emailHref} className="flex min-h-11 items-center gap-3 break-all hover:text-copper">
                 <Mail className="size-4 shrink-0 text-copper" aria-hidden />
                 {site.email}
               </a>
@@ -61,15 +61,15 @@ export function Footer() {
 
         <div>
           <h2 className="spec-label text-mist-400">Stránky</h2>
-          <ul className="mt-5 space-y-3 text-[15px]">
+          <ul className="mt-4 space-y-0 text-[15px]">
             <li>
-              <Link href="/" className="text-mist-400 hover:text-copper">
+              <Link href="/" className="inline-flex min-h-11 items-center text-mist-400 hover:text-copper">
                 Úvod
               </Link>
             </li>
             {nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="text-mist-400 hover:text-copper">
+                <Link href={item.href} className="inline-flex min-h-11 items-center text-mist-400 hover:text-copper">
                   {item.label}
                 </Link>
               </li>
