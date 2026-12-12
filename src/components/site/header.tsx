@@ -32,7 +32,7 @@ export function Header() {
               <span className="block font-display text-[15px] font-bold tracking-tight text-white">
                 Michal Kurty
               </span>
-              <span className="mt-1 hidden font-mono text-[10px] uppercase tracking-[0.18em] text-mist-400 sm:block">
+              <span className="mt-1 hidden font-mono text-[11px] uppercase tracking-[0.18em] text-mist-400 sm:block">
                 Voda / topení / kotle
               </span>
             </span>

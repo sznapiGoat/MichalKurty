@@ -33,7 +33,6 @@ export default function HomePage() {
 
       <Section id="sluzby" tone="light">
         <SectionHead
-          label="Služby"
           title="Voda, teplo a to, co je spojuje"
           lead="Tři okruhy práce, které spolu v každém domě souvisí. Když se řeší jeden, obvykle se narazí i na druhý."
         />
@@ -51,7 +50,6 @@ export default function HomePage() {
       <Section tone="light">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHead
-            label="Reference"
             title="Co mám za sebou"
             lead="Ukázky typických zakázek ze Znojma a okolí. Od výměny starých rozvodů po údržbu tepelného čerpadla."
           />

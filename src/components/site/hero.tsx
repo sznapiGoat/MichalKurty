@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowDown, Phone } from "lucide-react";
-import { site, fullAddress } from "@/lib/site";
+import { site } from "@/lib/site";
 import { PipeSchematic } from "./pipe-schematic";
 import { WhatsAppIcon } from "./whatsapp-icon";
 
@@ -9,11 +9,8 @@ export function Hero() {
     <section className="relative overflow-hidden bg-ink text-mist">
       <div className="container relative grid items-center gap-14 py-16 lg:grid-cols-[1.3fr_0.7fr] lg:gap-8 lg:py-24">
         <div className="min-w-0 max-w-2xl lg:max-w-3xl">
-          <p className="spec-label text-copper">
-            Znojmo · {fullAddress.split(",")[0]} · IČO {site.ico}
-          </p>
 
-          <h1 className="mt-6 break-words font-display text-[1.7rem] font-extrabold text-white display-tight sm:text-[2.9rem] md:text-[3.5rem] lg:text-[3.25rem] xl:text-[3.9rem]">
+          <h1 className="break-words font-display text-[1.7rem] font-extrabold text-white display-tight sm:text-[2.9rem] md:text-[3.5rem] lg:text-[3.25rem] xl:text-[3.9rem]">
             Vodoinstalatér a topenář{" "}
             <span className="text-copper">ve Znojmě</span>
           </h1>

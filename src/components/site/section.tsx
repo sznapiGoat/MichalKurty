@@ -35,7 +35,7 @@ export function SectionHead({
   tone = "light",
   className,
 }: {
-  label: string;
+  label?: string;
   title: string;
   lead?: string;
   tone?: "light" | "dark";
@@ -43,9 +43,11 @@ export function SectionHead({
 }) {
   return (
     <div className={cn("max-w-2xl", className)}>
-      <p className={cn("spec-label", tone === "dark" ? "text-copper" : "text-copper-deep")}>
+      {label ? (
+        <p className={cn("spec-label", tone === "dark" ? "text-copper" : "text-copper-deep")}>
         {label}
       </p>
+      ) : null}
       <h2
         className={cn(
           "mt-4 font-display text-3xl font-bold display-tight sm:text-4xl lg:text-[2.75rem]",

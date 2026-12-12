@@ -28,14 +28,15 @@ export function Signature({
         >
           {site.name}
         </span>
-        <span
+        <a
+          href={site.phoneHref}
           className={cn(
-            "mt-1 block font-mono text-[11px] uppercase tracking-[0.18em]",
+            "flex min-h-11 items-center font-mono text-[13px] tracking-[0.12em] underline-offset-4 hover:underline",
             tone === "dark" ? "text-mist-400" : "text-ink/65"
           )}
         >
           {site.phone}
-        </span>
+        </a>
       </span>
     </div>
   );
